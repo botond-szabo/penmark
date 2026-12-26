@@ -1,5 +1,7 @@
 title "Penmark"
 
+root "articles"
+
 structure {
   section "Documentation" path="documentation" default=#true
 }
