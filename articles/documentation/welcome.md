@@ -2,6 +2,6 @@
 title: Welcome
 ---
 
-# Welcome
+# Welcome!
 
 Hello, welcome to your new Penmark site.
