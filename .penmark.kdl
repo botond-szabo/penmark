@@ -1,4 +1,4 @@
-title "Penmark"
+title testMain
 
 structure {
   section "Documentation" path="documentation" default=#true
